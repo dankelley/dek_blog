@@ -11,8 +11,8 @@ representations of the history of three source types.
 ![Renewable energy sources.](/dek_blog/docs/assets/images/2026-12-13-renewable_energy.png)
 
 ```julia
-using HTTP, JSON3, DataFrames, CSV
-using GLMakie
+using HTTP, DataFrames, CSV
+using GLMakie # or CairoMakie
 # Construct URL. For related tasks, start by changing 'item'.
 prefix = "https://ourworldindata.org/grapher/"
 suffix = ".csv?v=1&csvType=full&useColumnShortNames=false"
