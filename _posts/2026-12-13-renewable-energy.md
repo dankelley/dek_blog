@@ -8,7 +8,7 @@ The following Julia code downloads a renewable-energy dataset from the [Our
 World in Data](https://ourworldindata.org) website, and plots timeseries
 representations of the history of three source types.
 
-![Renewable energy sources.](/dek_blog/docs/assets/images/2026-12-13-renewable-energy.png)
+![Renewable energy sources.](/dek_blog/docs/assets/images/2026-12-13-renewable_energy.png)
 
 ```julia
 using HTTP, JSON3, DataFrames, CSV
