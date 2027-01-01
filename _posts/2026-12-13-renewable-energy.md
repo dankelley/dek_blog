@@ -2,6 +2,9 @@
 title: Renewable energy
 author: Dan Kelley
 date: 2026-12-13
+tags:
+  - energy
+  - Julia language
 ---
 
 The following Julia code downloads a renewable-energy dataset from the [Our
